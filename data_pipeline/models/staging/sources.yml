@@ -1,0 +1,8 @@
+version: 2
+
+sources:
+  - name: raw
+    schema: main
+    tables:
+      - name: raw_ais
+        description: "DMA AIS vessel tracking data loaded via prepare_duckdb.py"

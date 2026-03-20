@@ -1,0 +1,26 @@
+port_id,port_name,country_code,lat,lon,port_type,max_vessel_length,max_draught
+NL-RTM,Rotterdam,NLD,51.9225,4.4792,Container,400,23
+DE-HAM,Hamburg,DEU,53.5455,9.9694,Container,340,15.5
+BE-ANT,Antwerp,BEL,51.2194,4.4025,Container,366,16
+GB-LON,London,GBR,51.5074,-0.1278,General,300,12
+NO-OSL,Oslo,NOR,59.9139,10.7522,General,200,10
+DK-CPH,Copenhagen,DNK,55.6761,12.5683,General,220,11
+SE-GOT,Gothenburg,SWE,57.7089,11.9746,Container,300,14.5
+FI-HEL,Helsinki,FIN,60.1699,24.9384,General,200,9.5
+DE-BRE,Bremen,DEU,53.0793,8.8017,Container,280,12
+NL-AMS,Amsterdam,NLD,52.3676,4.9041,General,250,11.5
+FR-HAV,Le Havre,FRA,49.4944,0.1079,Container,400,16
+ES-ALG,Algeciras,ESP,36.1408,-5.4536,Container,400,18
+PT-LIS,Lisbon,PRT,38.7169,-9.1399,General,250,13
+PL-GDA,Gdansk,POL,54.3520,18.6466,Container,300,13
+LT-KLA,Klaipeda,LTU,55.7172,21.1175,General,250,12
+EE-TAL,Tallinn,EST,59.4370,24.7536,General,200,11
+LV-RIG,Riga,LVA,56.9460,24.1059,General,180,10
+DE-KIE,Kiel,DEU,54.3233,10.1394,General,200,10
+DE-LUB,Lubeck,DEU,53.8654,10.6866,General,200,10
+NO-BER,Bergen,NOR,60.3913,5.3221,General,200,12
+NO-STA,Stavanger,NOR,58.9700,5.7331,Offshore,200,15
+GB-LIV,Liverpool,GBR,53.4008,-2.9837,Container,300,13
+GB-FEL,Felixstowe,GBR,51.9637,1.3514,Container,400,17
+FR-DKK,Dunkirk,FRA,51.0336,2.3622,Container,330,15
+BE-ZEB,Zeebrugge,BEL,51.3337,3.2007,Container,350,16

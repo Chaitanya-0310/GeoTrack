@@ -1,0 +1,95 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-primary: #050A14;
+  --bg-card: rgba(255, 255, 255, 0.04);
+  --border-card: rgba(0, 245, 255, 0.15);
+  --accent-cyan: #00F5FF;
+  --accent-green: #39FF14;
+  --accent-amber: #FFB800;
+  --text-primary: #E2E8F0;
+  --text-muted: #64748B;
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+html,
+body {
+  max-width: 100vw;
+  overflow-x: hidden;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+/* Glassmorphism card */
+.glass-card {
+  background: var(--bg-card);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--border-card);
+  border-radius: 12px;
+}
+
+/* Neon glow text effects */
+.glow-cyan {
+  text-shadow: 0 0 10px #00F5FF, 0 0 20px #00F5FF, 0 0 40px #00F5FF;
+  color: #00F5FF;
+}
+
+.glow-green {
+  text-shadow: 0 0 10px #39FF14, 0 0 20px #39FF14;
+  color: #39FF14;
+}
+
+.glow-amber {
+  text-shadow: 0 0 10px #FFB800, 0 0 20px #FFB800;
+  color: #FFB800;
+}
+
+/* Status indicator pulse */
+.status-live {
+  animation: live-pulse 2s ease-in-out infinite;
+}
+
+@keyframes live-pulse {
+  0%, 100% { opacity: 1; box-shadow: 0 0 6px #39FF14; }
+  50% { opacity: 0.6; box-shadow: 0 0 12px #39FF14, 0 0 20px #39FF14; }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 4px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.02);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(0, 245, 255, 0.3);
+  border-radius: 2px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 245, 255, 0.6);
+}
+
+/* Map container */
+.maplibregl-canvas {
+  outline: none;
+}
+
+/* Deck.gl tooltip override */
+.deckgl-tooltip {
+  display: none !important;
+}

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <!-- Tug - compact, sturdy hull with large wheelhouse -->
+  <g transform="translate(32,32)">
+    <!-- Hull (compact) -->
+    <path d="M0,-18 L7,-12 L9,0 L8,12 L4,20 L-4,20 L-8,12 L-9,0 L-7,-12 Z" fill="#C864FF" stroke="#fff" stroke-width="1.5"/>
+    <!-- Large wheelhouse -->
+    <rect x="-5" y="-8" width="10" height="10" rx="2" fill="#9A4FCC"/>
+    <!-- Push bar at bow -->
+    <rect x="-6" y="-16" width="12" height="3" rx="1" fill="#7A3FAA"/>
+    <!-- Exhaust stack -->
+    <rect x="-2" y="5" width="4" height="6" rx="1" fill="#7A3FAA"/>
+    <!-- Bow marker -->
+    <circle cx="0" cy="-15" r="1.5" fill="#fff" opacity="0.8"/>
+  </g>
+</svg>

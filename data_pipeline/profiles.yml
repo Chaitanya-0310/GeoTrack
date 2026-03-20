@@ -1,0 +1,22 @@
+geotrack:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: "../data/geotrack.duckdb"
+      extensions:
+        - spatial
+        - httpfs
+      settings:
+        threads: 4
+        memory_limit: "4GB"
+
+    prod:
+      type: duckdb
+      path: "../data/geotrack.duckdb"
+      extensions:
+        - spatial
+        - httpfs
+      settings:
+        threads: 8
+        memory_limit: "8GB"

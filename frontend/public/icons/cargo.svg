@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <!-- Cargo ship - blocky hull with containers -->
+  <g transform="translate(32,32)">
+    <!-- Hull -->
+    <path d="M0,-28 L10,-20 L12,-4 L10,16 L6,26 L-6,26 L-10,16 L-12,-4 L-10,-20 Z" fill="#00F5FF" stroke="#fff" stroke-width="1.5"/>
+    <!-- Bridge/superstructure -->
+    <rect x="-5" y="-10" width="10" height="8" rx="1" fill="#006B7A"/>
+    <!-- Container stacks -->
+    <rect x="-7" y="2" width="6" height="5" rx="0.5" fill="#008B9A"/>
+    <rect x="1" y="2" width="6" height="5" rx="0.5" fill="#008B9A"/>
+    <rect x="-7" y="9" width="6" height="5" rx="0.5" fill="#005566"/>
+    <rect x="1" y="9" width="6" height="5" rx="0.5" fill="#005566"/>
+    <!-- Bow marker -->
+    <circle cx="0" cy="-24" r="2" fill="#fff" opacity="0.8"/>
+  </g>
+</svg>

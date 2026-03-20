@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <!-- Tanker - long rounded hull with dome tanks -->
+  <g transform="translate(32,32)">
+    <!-- Hull -->
+    <path d="M0,-28 L8,-22 L10,-4 L10,18 L6,26 L-6,26 L-10,18 L-10,-4 L-8,-22 Z" fill="#FFB800" stroke="#fff" stroke-width="1.5"/>
+    <!-- Tank domes -->
+    <ellipse cx="0" cy="-8" rx="6" ry="4" fill="#CC9300"/>
+    <ellipse cx="0" cy="2" rx="6" ry="4" fill="#CC9300"/>
+    <ellipse cx="0" cy="12" rx="6" ry="4" fill="#AA7A00"/>
+    <!-- Bridge at stern -->
+    <rect x="-4" y="18" width="8" height="5" rx="1" fill="#886200"/>
+    <!-- Bow marker -->
+    <circle cx="0" cy="-24" r="2" fill="#fff" opacity="0.8"/>
+  </g>
+</svg>

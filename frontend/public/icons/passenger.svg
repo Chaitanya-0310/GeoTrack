@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <!-- Passenger/cruise - sleek hull with multi-deck superstructure -->
+  <g transform="translate(32,32)">
+    <!-- Hull -->
+    <path d="M0,-28 L9,-20 L11,-4 L11,14 L7,26 L-7,26 L-11,14 L-11,-4 L-9,-20 Z" fill="#39FF14" stroke="#fff" stroke-width="1.5"/>
+    <!-- Deck levels -->
+    <rect x="-7" y="-14" width="14" height="4" rx="1" fill="#2ACC10"/>
+    <rect x="-6" y="-9" width="12" height="4" rx="1" fill="#22AA0D"/>
+    <rect x="-5" y="-4" width="10" height="4" rx="1" fill="#1A880A"/>
+    <!-- Windows -->
+    <rect x="-5" y="3" width="3" height="2" rx="0.5" fill="#fff" opacity="0.5"/>
+    <rect x="-1" y="3" width="3" height="2" rx="0.5" fill="#fff" opacity="0.5"/>
+    <rect x="3" y="3" width="3" height="2" rx="0.5" fill="#fff" opacity="0.5"/>
+    <!-- Funnel -->
+    <rect x="-2" y="8" width="4" height="7" rx="1" fill="#1A880A"/>
+    <!-- Bow marker -->
+    <circle cx="0" cy="-24" r="2" fill="#fff" opacity="0.8"/>
+  </g>
+</svg>

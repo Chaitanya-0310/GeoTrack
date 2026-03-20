@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <!-- Bulk Carrier - wide hull with open holds -->
+  <g transform="translate(32,32)">
+    <!-- Hull (wide) -->
+    <path d="M0,-28 L11,-20 L13,-4 L12,16 L7,26 L-7,26 L-12,16 L-13,-4 L-11,-20 Z" fill="#00BBDD" stroke="#fff" stroke-width="1.5"/>
+    <!-- Open cargo holds -->
+    <rect x="-8" y="-14" width="16" height="6" rx="1" fill="#007799" opacity="0.8"/>
+    <rect x="-8" y="-6" width="16" height="6" rx="1" fill="#006688" opacity="0.8"/>
+    <rect x="-8" y="2" width="16" height="6" rx="1" fill="#005577" opacity="0.8"/>
+    <!-- Bridge at stern -->
+    <rect x="-5" y="12" width="10" height="8" rx="1" fill="#004466"/>
+    <!-- Bow marker -->
+    <circle cx="0" cy="-24" r="2" fill="#fff" opacity="0.8"/>
+  </g>
+</svg>

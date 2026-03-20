@@ -1,0 +1,31 @@
+# Data files (large)
+data/raw/
+data/*.duckdb
+data/*.duckdb.wal
+
+# Environment
+.env
+.env.local
+frontend/.env.local
+
+# Node
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+dist/
+
+# dbt
+data_pipeline/target/
+data_pipeline/dbt_packages/
+data_pipeline/logs/
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <!-- Default vessel -->
+  <g transform="translate(32,32)">
+    <!-- Hull -->
+    <path d="M0,-22 L8,-16 L10,-2 L9,14 L5,22 L-5,22 L-9,14 L-10,-2 L-8,-16 Z" fill="#94A3B8" stroke="#fff" stroke-width="1.5"/>
+    <!-- Bridge -->
+    <rect x="-4" y="-6" width="8" height="8" rx="1" fill="#64748B"/>
+    <!-- Bow marker -->
+    <circle cx="0" cy="-18" r="2" fill="#fff" opacity="0.8"/>
+  </g>
+</svg>
